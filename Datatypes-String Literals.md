@@ -15,6 +15,7 @@ print("The entered string is:", men_stepped_on_the_moon)
 
 ## Output
 Enter a string: Hello World
+
 The entered string is: Hello World
 
 ## Result
